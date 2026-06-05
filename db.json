@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": 1780389819764,
+      "text": "test task from terminal",
+      "completed": false
+    },
+    {
+      "id": 1780390064884,
+      "text": "terminal test task",
+      "completed": false
+    },
+    {
+      "id": 1780390093113,
+      "text": "s",
+      "completed": false
+    },
+    {
+      "id": 1780390100205,
+      "text": "ss",
+      "completed": false
+    },
+    {
+      "id": 1780656202154,
+      "text": "terminal add test",
+      "completed": false
+    },
+    {
+      "id": 1780660895538,
+      "text": "backend persistence test",
+      "completed": false
+    },
+    {
+      "id": 1780662866052,
+      "text": "z",
+      "completed": false
+    }
+  ]
+}
